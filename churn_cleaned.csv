@@ -1,0 +1,501 @@
+customer_id,gender,age,tenure_months,contract,monthly_charges,total_charges,support_calls,payment_method,churn,support_calls_outlier_flag
+C1000,Female,69.0,57.0,One year,64.43,3672.51,3,Bank transfer,No,0
+C1001,Female,76.0,37.0,Month-to-month,49.44,1829.28,3,Credit card,No,0
+C1002,Female,38.0,23.0,Two year,38.21,878.83,1,Credit card,No,0
+C1003,Female,19.0,34.0,One year,56.16,1909.44,1,UPI,No,0
+C1004,Male,78.0,39.0,Month-to-month,37.4,1458.6,0,Cash,Yes,0
+C1005,Male,55.0,33.0,Two year,73.07,2411.31,4,Credit card,Yes,0
+C1006,Male,33.0,34.0,One year,36.25,1232.5,2,Credit card,No,0
+C1007,Female,65.0,45.0,One year,60.760000000000005,3726.0,4,Credit card,No,0
+C1008,Male,46.0,21.0,Month-to-month,35.46,744.66,1,UPI,No,0
+C1009,Male,35.0,8.0,Month-to-month,50.84,406.72,1,Cash,No,0
+C1010,Female,65.0,44.0,Month-to-month,49.38,2172.72,1,Bank transfer,Yes,0
+C1011,Female,66.0,8.0,Two year,98.13,785.04,2,UPI,No,0
+C1012,Female,49.0,18.0,One year,73.26,1318.68,0,Credit card,Yes,0
+C1013,Female,57.0,34.0,Two year,60.760000000000005,2030.14,1,UPI,No,0
+C1014,Male,34.0,35.0,Month-to-month,77.47,2711.45,2,Bank transfer,Yes,0
+C1015,Male,75.0,22.0,Month-to-month,18.0,396.0,1,UPI,Yes,0
+C1016,Male,78.0,25.0,One year,63.92,1598.0,2,Bank transfer,Yes,0
+C1017,Male,78.0,32.0,Month-to-month,114.94,3678.08,1,Cash,Yes,0
+C1018,Male,63.0,16.0,Two year,68.31,1092.96,3,Credit card,No,0
+C1019,Female,20.0,63.0,One year,66.7,4202.1,1,UPI,No,0
+C1020,Female,40.0,14.0,One year,78.7,1101.8,1,Credit card,No,0
+C1021,Female,45.0,23.0,Month-to-month,87.39,2009.97,3,Bank transfer,No,0
+C1022,Male,77.0,20.0,Two year,18.0,360.0,2,UPI,No,0
+C1023,Female,51.0,28.0,Two year,22.94,642.32,0,UPI,No,0
+C1024,Female,51.0,61.0,One year,70.26,4285.86,0,Credit card,No,0
+C1025,Male,27.0,14.0,Month-to-month,47.13,659.82,2,Credit card,Yes,0
+C1026,Male,67.0,34.0,Month-to-month,97.8,3325.2,3,UPI,Yes,0
+C1027,Female,38.0,38.0,Month-to-month,57.12,2170.56,2,Bank transfer,Yes,0
+C1028,Male,23.0,50.0,Month-to-month,18.0,900.0,0,Credit card,No,0
+C1029,Female,79.0,15.0,One year,33.3,499.5,4,Credit card,Yes,0
+C1030,Male,29.0,15.0,One year,18.0,270.0,2,UPI,No,0
+C1031,Male,19.0,23.0,Two year,59.15,1360.45,2,Bank transfer,No,0
+C1032,Female,22.0,24.0,Month-to-month,60.29,1446.96,1,UPI,No,0
+C1033,Male,46.0,13.0,Month-to-month,54.39,707.07,1,UPI,No,0
+C1034,Male,24.0,39.0,Month-to-month,91.97,3586.83,1,Credit card,No,0
+C1035,Male,70.0,36.0,Month-to-month,94.96,3418.56,3,Bank transfer,Yes,0
+C1036,Male,49.0,72.0,Month-to-month,60.74,4373.28,0,Cash,No,0
+C1037,Female,38.0,21.0,Month-to-month,18.0,378.0,0,Cash,No,0
+C1038,Male,18.0,13.0,Month-to-month,80.43,1045.59,2,Bank transfer,Yes,0
+C1039,Male,47.0,14.0,One year,78.88,1104.32,1,Bank transfer,No,0
+C1040,Female,27.0,32.0,Month-to-month,72.73,2327.36,3,UPI,No,0
+C1041,Female,78.0,16.0,Two year,89.54,1432.64,3,Credit card,No,0
+C1042,Male,36.0,40.0,One year,35.88,1435.2,0,UPI,No,0
+C1043,Female,47.0,17.0,Month-to-month,115.22,1958.74,6,Bank transfer,Yes,0
+C1044,Male,19.0,29.0,Two year,41.01,1189.29,2,Bank transfer,No,0
+C1045,Female,26.0,25.0,Two year,83.73,2093.25,5,Cash,No,0
+C1046,Female,30.0,14.0,Month-to-month,22.82,319.48,0,Cash,Yes,0
+C1047,Female,21.0,9.0,Month-to-month,41.74,375.66,1,Credit card,Yes,0
+C1048,Male,63.0,52.0,One year,102.91,5351.32,0,Credit card,No,0
+C1049,Male,76.0,33.0,Month-to-month,58.48,1929.84,1,UPI,Yes,0
+C1050,Female,79.0,11.0,Month-to-month,86.0,946.0,2,Cash,No,0
+C1051,Female,34.0,12.0,Month-to-month,70.92,851.04,2,Cash,Yes,0
+C1052,Male,66.0,72.0,One year,62.38,4491.36,5,Credit card,No,0
+C1053,Male,49.0,15.0,Month-to-month,99.1,1486.5,3,Credit card,No,0
+C1054,Male,20.0,30.0,One year,59.08,1772.4,4,Bank transfer,No,0
+C1055,Female,23.0,7.0,One year,20.48,143.36,1,Bank transfer,No,0
+C1056,Male,51.0,20.0,Month-to-month,44.92,898.4,2,Cash,No,0
+C1057,Female,44.0,42.0,One year,78.78,3308.76,3,Cash,No,0
+C1058,Female,18.0,6.0,Month-to-month,74.89,449.34,4,Credit card,No,0
+C1059,Female,75.0,18.0,Month-to-month,25.82,464.76,1,Credit card,No,0
+C1060,Male,63.0,17.0,One year,46.89,797.13,2,Bank transfer,No,0
+C1061,Female,49.0,36.0,Month-to-month,50.46,1816.56,1,Bank transfer,Yes,0
+C1062,Female,79.0,34.0,Month-to-month,55.86,1899.24,1,Cash,No,0
+C1063,Male,78.0,36.0,One year,30.6,1101.6,4,Bank transfer,No,0
+C1064,Female,78.0,30.0,One year,49.29,1478.7,4,Bank transfer,No,0
+C1065,Female,46.0,34.0,One year,46.78,1590.52,0,UPI,No,0
+C1066,Female,72.0,10.0,One year,84.29,842.9,1,Credit card,No,0
+C1067,Female,49.0,30.0,Month-to-month,85.23,2556.9,3,Cash,Yes,0
+C1068,Male,63.0,58.0,Month-to-month,61.35,3558.3,0,Cash,No,0
+C1069,Female,71.0,27.0,Month-to-month,55.2,1490.4,2,Credit card,Yes,0
+C1070,Female,28.0,17.0,Month-to-month,68.5,1164.5,2,UPI,No,0
+C1071,Male,45.0,18.0,Month-to-month,44.59,802.62,3,UPI,Yes,0
+C1072,Female,25.0,55.0,Two year,36.33,1998.15,4,UPI,No,0
+C1073,Male,35.0,3.0,Month-to-month,41.49,124.47,2,Cash,Yes,0
+C1074,Female,43.0,72.0,Month-to-month,49.13,3537.36,4,Cash,No,0
+C1075,Female,71.0,5.0,Month-to-month,35.91,179.55,5,Credit card,Yes,0
+C1076,Female,71.0,22.0,Month-to-month,69.05,1519.1,0,UPI,No,0
+C1077,Male,42.0,12.0,One year,83.24,998.88,0,Cash,No,0
+C1078,Male,38.0,36.0,One year,25.32,911.52,2,Cash,No,0
+C1079,Female,50.0,39.0,One year,65.63,2559.57,1,Credit card,No,0
+C1080,Male,74.0,29.0,One year,59.5,1725.5,1,Cash,No,0
+C1081,Female,78.0,24.0,Month-to-month,73.54,1764.96,2,UPI,Yes,0
+C1082,Male,32.0,7.0,Two year,64.68,452.76,2,Bank transfer,No,0
+C1083,Female,29.0,20.0,Month-to-month,28.66,573.2,5,Credit card,Yes,0
+C1084,Female,61.0,23.0,Month-to-month,33.44,769.12,0,Bank transfer,Yes,0
+C1085,Male,36.0,12.0,Month-to-month,65.74,788.88,4,Bank transfer,Yes,0
+C1086,Female,30.0,32.0,One year,90.72,2903.04,2,Bank transfer,No,0
+C1087,Female,19.0,29.0,Month-to-month,18.0,522.0,1,Cash,Yes,0
+C1088,Male,42.0,21.0,Month-to-month,73.64,1546.44,3,UPI,Yes,0
+C1089,Male,46.0,26.0,Month-to-month,94.74,2463.24,1,Cash,No,0
+C1090,Female,52.0,21.0,Month-to-month,61.17,1284.57,4,Bank transfer,Yes,0
+C1091,Male,30.0,7.0,One year,78.76,551.32,1,Cash,No,0
+C1092,Male,46.0,35.0,Month-to-month,47.42,1659.7,1,Bank transfer,No,0
+C1093,Female,60.0,2.0,Month-to-month,62.02,124.04,0,Bank transfer,No,0
+C1094,Female,46.0,31.0,Month-to-month,24.48,758.88,4,Bank transfer,No,0
+C1095,Male,29.0,10.0,One year,18.0,180.0,1,Cash,No,0
+C1096,Male,49.0,32.0,Month-to-month,88.57,2834.24,0,Credit card,No,0
+C1097,Male,59.0,33.0,Month-to-month,40.38,1332.54,2,Bank transfer,Yes,0
+C1098,Female,41.0,33.0,Month-to-month,53.61,1769.13,4,UPI,No,0
+C1099,Male,34.0,42.0,Two year,30.34,1274.28,2,Cash,No,0
+C1100,Female,49.0,52.0,Two year,29.75,1547.0,1,Credit card,No,0
+C1101,Female,40.0,20.0,One year,60.65,1213.0,1,Bank transfer,No,0
+C1102,Female,42.0,41.0,Month-to-month,46.76,1917.16,1,Credit card,Yes,0
+C1103,Female,39.0,19.0,Two year,74.45,1414.55,2,Cash,No,0
+C1104,Female,36.0,32.0,One year,76.31,2441.92,3,Cash,No,0
+C1105,Male,62.0,45.0,One year,73.02,3285.9,1,Credit card,No,0
+C1106,Male,46.0,15.0,Month-to-month,60.760000000000005,1064.55,2,Cash,No,0
+C1107,Male,46.0,3.0,Month-to-month,104.44,313.32,4,UPI,Yes,0
+C1108,Female,58.0,14.0,Month-to-month,38.31,536.34,2,Cash,Yes,0
+C1109,Female,40.0,49.0,Two year,63.63,3117.87,1,Bank transfer,No,0
+C1110,Male,24.0,13.0,Month-to-month,93.32,1213.16,2,Credit card,Yes,0
+C1111,Male,70.0,47.0,Month-to-month,96.61,4540.67,4,Credit card,Yes,0
+C1112,Female,21.0,14.0,Month-to-month,29.46,1480.5900000000001,1,UPI,Yes,0
+C1113,Female,53.0,23.0,One year,57.19,1315.37,5,Credit card,No,0
+C1114,Male,46.0,26.0,Month-to-month,60.760000000000005,2572.7,3,Credit card,No,0
+C1115,Female,31.0,13.0,Two year,77.7,1010.1,1,Cash,No,0
+C1116,Female,20.0,23.0,One year,69.88,1480.5900000000001,1,Cash,No,0
+C1117,Female,73.0,8.0,One year,59.56,1480.5900000000001,4,UPI,No,0
+C1118,Male,44.0,21.0,Month-to-month,55.4,1163.4,1,Credit card,No,0
+C1119,Female,39.0,25.0,One year,72.21,1805.25,2,Credit card,No,0
+C1120,Female,63.0,4.0,One year,58.69,234.76,3,Cash,No,0
+C1121,Female,20.0,14.0,One year,63.94,895.16,6,UPI,No,0
+C1122,Male,53.0,31.0,Month-to-month,66.96,2075.76,4,Credit card,Yes,0
+C1123,Female,48.0,12.0,Month-to-month,48.05,576.6,1,UPI,Yes,0
+C1124,Female,52.0,34.0,Month-to-month,78.3,2662.2,2,UPI,No,0
+C1125,Male,25.0,36.0,Month-to-month,120.0,4320.0,1,Bank transfer,Yes,0
+C1126,Female,77.0,31.0,Month-to-month,20.58,637.98,3,UPI,Yes,0
+C1127,Male,32.0,41.0,Month-to-month,73.1,2997.1,3,Cash,Yes,0
+C1128,Female,60.0,7.0,Month-to-month,46.0,322.0,2,Bank transfer,Yes,0
+C1129,Female,64.0,46.0,One year,79.44,3654.24,4,Cash,No,0
+C1130,Female,39.0,13.0,Month-to-month,66.16,860.08,2,UPI,No,0
+C1131,Male,26.0,28.0,Two year,84.05,2353.4,2,Bank transfer,No,0
+C1132,Male,36.0,68.0,One year,94.39,6418.52,60,UPI,No,1
+C1133,Female,46.0,21.0,Month-to-month,69.81,1466.01,6,Bank transfer,No,0
+C1134,Male,74.0,26.0,One year,93.3,2425.8,1,Bank transfer,No,0
+C1135,Female,76.0,13.0,Month-to-month,60.760000000000005,234.0,3,UPI,No,0
+C1136,Female,32.0,67.0,Two year,104.76,7018.92,3,Cash,No,0
+C1137,Female,55.0,14.0,Month-to-month,74.38,1041.32,2,Cash,No,0
+C1138,Female,27.0,38.0,One year,91.95,3494.1,3,Cash,No,0
+C1139,Male,62.0,52.0,Month-to-month,34.5,1794.0,1,Credit card,No,0
+C1140,Female,43.0,40.0,Month-to-month,44.23,1769.2,1,Bank transfer,Yes,0
+C1141,Male,62.0,32.0,Month-to-month,68.65,2196.8,1,UPI,No,0
+C1142,Female,60.0,28.0,Two year,64.57,1807.96,3,Credit card,No,0
+C1143,Female,79.0,10.0,One year,72.08,720.8,1,Cash,No,0
+C1144,Female,48.0,66.0,Month-to-month,92.11,6079.26,2,Credit card,No,0
+C1145,Male,39.0,31.0,Month-to-month,20.87,646.97,2,Cash,Yes,0
+C1146,Female,50.0,26.0,Month-to-month,89.35,2323.1,2,UPI,Yes,0
+C1147,Female,28.0,12.0,Month-to-month,65.21,782.52,1,UPI,Yes,0
+C1148,Female,24.0,27.0,Month-to-month,59.91,1617.57,1,Credit card,Yes,0
+C1149,Female,50.0,25.0,Month-to-month,28.22,705.5,2,Bank transfer,No,0
+C1150,Female,69.0,68.0,Two year,77.58,5275.44,2,Bank transfer,No,0
+C1151,Female,51.0,26.0,Two year,18.0,468.0,2,UPI,Yes,0
+C1152,Female,66.0,27.0,Month-to-month,81.21,2192.67,1,Cash,Yes,0
+C1153,Female,29.0,12.0,One year,27.7,332.4,0,UPI,No,0
+C1154,Female,46.0,16.0,Month-to-month,66.34,1061.44,3,Bank transfer,Yes,0
+C1155,Male,56.0,35.0,One year,62.02,2170.7,6,UPI,No,0
+C1156,Male,39.0,6.0,Month-to-month,94.24,565.44,1,Bank transfer,Yes,0
+C1157,Male,18.0,46.0,One year,60.53,2784.38,1,Credit card,No,0
+C1158,Female,22.0,47.0,One year,47.65,2239.55,5,UPI,Yes,0
+C1159,Female,75.0,15.0,One year,52.33,784.95,2,Bank transfer,Yes,0
+C1160,Male,55.0,32.0,Month-to-month,96.82,3098.24,3,Bank transfer,No,0
+C1161,Male,34.0,53.0,Two year,78.41,4155.73,1,UPI,No,0
+C1162,Female,34.0,24.0,Month-to-month,55.36,1328.64,0,Bank transfer,Yes,0
+C1163,Male,20.0,21.0,Month-to-month,59.09,1240.89,0,Bank transfer,No,0
+C1164,Male,76.0,23.0,Month-to-month,25.82,593.86,2,UPI,No,0
+C1165,Male,24.0,26.0,Month-to-month,74.71,2316.01,4,Credit card,No,0
+C1166,Female,46.0,17.0,Two year,21.0,357.0,1,Bank transfer,Yes,0
+C1167,Male,32.0,20.0,Two year,83.79,1675.8,5,Cash,No,0
+C1168,Male,38.0,31.0,Month-to-month,68.22,2114.82,4,Cash,No,0
+C1169,Female,34.0,19.0,Two year,120.0,2280.0,1,UPI,No,0
+C1170,Male,69.0,11.0,Month-to-month,37.5,412.5,1,Cash,Yes,0
+C1171,Male,20.0,6.0,Month-to-month,62.43,374.58,1,Cash,Yes,0
+C1172,Female,39.0,27.0,Month-to-month,109.96,2968.92,1,Bank transfer,Yes,0
+C1173,Female,35.0,51.0,Two year,94.78,4833.78,2,Credit card,No,0
+C1174,Male,34.0,33.0,Month-to-month,47.59,1570.47,0,Bank transfer,No,0
+C1175,Male,29.0,12.0,Month-to-month,60.760000000000005,847.2,2,Bank transfer,Yes,0
+C1176,Male,74.0,16.0,Month-to-month,65.05,1040.8,2,UPI,Yes,0
+C1177,Female,41.0,21.0,Two year,72.05,1513.05,60,Cash,Yes,1
+C1178,Female,43.0,69.0,Two year,47.53,3279.57,4,Cash,No,0
+C1179,Male,41.0,71.0,One year,62.77,4456.67,2,UPI,No,0
+C1180,Female,78.0,66.0,Two year,25.05,1653.3,3,UPI,No,0
+C1181,Female,39.0,28.0,Two year,68.38,1914.64,2,Credit card,Yes,0
+C1182,Male,39.0,72.0,Month-to-month,76.25,5490.0,1,Credit card,No,0
+C1183,Male,38.0,16.0,Month-to-month,59.31,948.96,3,UPI,Yes,0
+C1184,Female,38.0,21.0,One year,24.62,517.02,1,UPI,No,0
+C1185,Female,23.0,44.0,One year,89.71,3947.24,1,UPI,No,0
+C1186,Female,55.0,31.0,Month-to-month,60.760000000000005,2297.41,2,Credit card,Yes,0
+C1187,Male,19.0,32.0,Month-to-month,46.85,1499.2,2,UPI,Yes,0
+C1188,Male,32.0,13.0,One year,57.98,753.74,5,Bank transfer,Yes,0
+C1189,Male,30.0,25.0,Month-to-month,27.48,687.0,2,UPI,Yes,0
+C1190,Male,36.0,16.0,Two year,39.36,629.76,0,Bank transfer,No,0
+C1191,Male,64.0,10.0,Month-to-month,51.55,515.5,1,UPI,No,0
+C1192,Male,55.0,18.0,Month-to-month,95.71,1722.78,3,Bank transfer,Yes,0
+C1193,Female,46.0,31.0,Two year,49.01,1519.31,2,Bank transfer,No,0
+C1194,Female,39.0,40.0,Month-to-month,81.01,3240.4,1,Cash,No,0
+C1195,Female,75.0,6.0,Month-to-month,51.54,309.24,1,Credit card,Yes,0
+C1196,Female,20.0,26.0,One year,71.2,1851.2,2,Cash,No,0
+C1197,Female,49.0,25.0,Two year,61.47,1536.75,1,UPI,Yes,0
+C1198,Female,67.0,30.0,Month-to-month,86.83,2604.9,2,Credit card,Yes,0
+C1199,Male,50.0,12.0,Month-to-month,51.63,619.56,1,Bank transfer,Yes,0
+C1200,Female,75.0,12.0,One year,25.69,308.28,1,Credit card,No,0
+C1201,Female,37.0,52.0,Two year,30.45,1583.4,0,Credit card,No,0
+C1202,Male,20.0,15.0,Month-to-month,51.7,775.5,2,Cash,No,0
+C1203,Female,65.0,20.0,Month-to-month,33.77,675.4,2,Credit card,Yes,0
+C1204,Female,22.0,21.0,Month-to-month,75.26,1580.46,2,Bank transfer,Yes,0
+C1205,Male,65.0,17.0,Month-to-month,60.760000000000005,907.12,3,Credit card,Yes,0
+C1206,Male,63.0,35.0,Month-to-month,120.0,4200.0,4,Credit card,Yes,0
+C1207,Female,70.0,33.0,One year,21.56,711.48,3,Credit card,Yes,0
+C1208,Male,47.0,24.0,Month-to-month,70.09,1682.16,3,Credit card,Yes,0
+C1209,Female,73.0,17.0,Month-to-month,36.8,625.6,2,UPI,Yes,0
+C1210,Male,28.0,23.0,One year,52.66,1211.18,2,UPI,No,0
+C1211,Female,44.0,27.0,One year,68.54,1850.58,1,Credit card,No,0
+C1212,Male,25.0,16.0,Month-to-month,18.0,288.0,0,UPI,No,0
+C1213,Female,65.0,36.0,Two year,70.92,2553.12,3,UPI,No,0
+C1214,Female,62.0,46.0,One year,112.57,5178.22,2,Bank transfer,No,0
+C1215,Female,67.0,57.0,One year,53.66,1480.5900000000001,4,Cash,No,0
+C1216,Female,65.0,55.0,Month-to-month,71.5,3932.5,0,Bank transfer,No,0
+C1217,Male,37.0,21.0,Month-to-month,90.62,1903.02,1,Cash,Yes,0
+C1218,Male,46.0,28.0,Two year,60.9,1705.2,3,Credit card,No,0
+C1219,Female,75.0,24.0,Month-to-month,50.48,1211.52,1,Credit card,Yes,0
+C1220,Male,46.0,23.0,Month-to-month,18.0,414.0,4,Cash,Yes,0
+C1221,Male,23.0,23.0,Month-to-month,60.760000000000005,1863.46,1,UPI,No,0
+C1222,Female,75.0,26.0,One year,62.17,1616.42,3,Cash,No,0
+C1223,Female,79.0,50.0,Two year,39.68,1984.0,0,UPI,No,0
+C1224,Female,45.0,32.0,Month-to-month,68.16,2181.12,4,Credit card,No,0
+C1225,Female,65.0,11.0,Two year,50.41,554.51,2,Cash,Yes,0
+C1226,Female,20.0,45.0,Month-to-month,51.79,2330.55,1,Bank transfer,No,0
+C1227,Female,23.0,30.0,One year,80.16,2404.8,1,Cash,No,0
+C1228,Female,35.0,35.0,One year,31.54,1103.9,2,UPI,No,0
+C1229,Male,58.0,31.0,Month-to-month,91.18,2826.58,5,Credit card,Yes,0
+C1230,Female,26.0,32.0,Month-to-month,30.06,961.92,3,Bank transfer,Yes,0
+C1231,Male,20.0,33.0,Month-to-month,48.43,1598.19,1,Credit card,No,0
+C1232,Female,59.0,7.0,Two year,113.07,791.49,1,Bank transfer,No,0
+C1233,Male,65.0,35.0,One year,93.18,3261.3,1,UPI,No,0
+C1234,Female,63.0,16.0,Two year,60.760000000000005,1079.04,3,Cash,No,0
+C1235,Female,67.0,19.0,Two year,41.49,788.31,3,Cash,No,0
+C1236,Female,46.0,26.0,Month-to-month,51.77,1346.02,2,UPI,No,0
+C1237,Female,46.0,62.0,One year,66.83,4143.46,2,Cash,No,0
+C1238,Male,50.0,13.0,Month-to-month,65.94,857.22,1,Credit card,No,0
+C1239,Male,71.0,26.0,Month-to-month,62.73,1630.98,2,Credit card,No,0
+C1240,Male,39.0,22.0,Two year,64.23,1413.06,0,Cash,No,0
+C1241,Female,24.0,44.0,One year,59.64,2624.16,4,Bank transfer,No,0
+C1242,Female,64.0,22.0,Month-to-month,28.95,636.9,3,UPI,Yes,0
+C1243,Male,35.0,30.0,Month-to-month,60.760000000000005,1562.7,1,Credit card,Yes,0
+C1244,Male,78.0,13.0,One year,87.87,1142.31,60,UPI,No,1
+C1245,Male,46.0,49.0,Two year,30.79,1508.71,1,Bank transfer,No,0
+C1246,Female,70.0,9.0,One year,60.26,542.34,3,Cash,Yes,0
+C1247,Male,20.0,34.0,Month-to-month,44.51,1513.34,1,Cash,Yes,0
+C1248,Female,58.0,30.0,Month-to-month,67.78,2033.4,1,UPI,Yes,0
+C1249,Female,45.0,33.0,Month-to-month,55.28,1824.24,3,UPI,No,0
+C1250,Male,46.0,9.0,One year,101.93,917.37,1,Credit card,No,0
+C1251,Male,34.0,22.0,Two year,77.66,1708.52,3,Credit card,No,0
+C1252,Female,46.0,43.0,Month-to-month,32.2,1384.6,5,UPI,Yes,0
+C1253,Male,42.0,68.0,Month-to-month,81.78,5561.04,1,Bank transfer,No,0
+C1254,Female,70.0,24.0,Month-to-month,45.63,1095.12,4,Credit card,Yes,0
+C1255,Female,44.0,41.0,One year,50.58,2073.78,1,UPI,No,0
+C1256,Female,20.0,28.0,Two year,72.85,2039.8,2,UPI,No,0
+C1257,Female,72.0,25.0,Month-to-month,52.71,1317.75,2,Cash,Yes,0
+C1258,Female,29.0,20.0,Month-to-month,87.32,1746.4,2,Cash,Yes,0
+C1259,Male,34.0,26.0,One year,45.64,1186.64,2,UPI,No,0
+C1260,Male,71.0,39.0,Month-to-month,49.53,1480.5900000000001,6,UPI,Yes,0
+C1261,Male,73.0,41.0,Two year,48.59,1992.19,2,Cash,No,0
+C1262,Female,74.0,11.0,Month-to-month,50.86,559.46,0,Bank transfer,No,0
+C1263,Female,44.0,19.0,Month-to-month,60.760000000000005,1757.12,3,UPI,No,0
+C1264,Male,64.0,12.0,Two year,80.72,968.64,1,Bank transfer,No,0
+C1265,Male,38.0,27.0,Month-to-month,107.75,2909.25,7,Credit card,Yes,0
+C1266,Female,63.0,21.0,Month-to-month,120.0,2520.0,0,UPI,No,0
+C1267,Male,49.0,32.0,Month-to-month,39.23,1255.36,1,UPI,No,0
+C1268,Female,21.0,33.0,Month-to-month,66.76,2203.08,2,Cash,Yes,0
+C1269,Female,43.0,4.0,Month-to-month,35.59,142.36,4,Credit card,No,0
+C1270,Male,46.0,26.0,Month-to-month,60.760000000000005,1184.56,1,Cash,Yes,0
+C1271,Male,33.0,51.0,Month-to-month,49.25,2511.75,2,UPI,No,0
+C1272,Male,41.0,19.0,Month-to-month,38.57,732.83,3,Credit card,No,0
+C1273,Female,49.0,18.0,One year,38.7,696.6,1,Bank transfer,No,0
+C1274,Male,21.0,46.0,One year,61.39,2823.94,1,Bank transfer,No,0
+C1275,Male,27.0,42.0,Month-to-month,34.58,1452.36,1,Credit card,No,0
+C1276,Female,65.0,13.0,Month-to-month,86.05,1118.65,2,Credit card,Yes,0
+C1277,Male,46.0,39.0,Month-to-month,42.06,1640.34,1,Credit card,No,0
+C1278,Female,55.0,16.0,Two year,120.0,1920.0,0,UPI,No,0
+C1279,Male,53.0,18.0,Two year,53.72,966.96,4,Credit card,No,0
+C1280,Male,52.0,13.0,Month-to-month,66.8,868.4,0,Bank transfer,No,0
+C1281,Male,43.0,11.0,Month-to-month,32.62,358.82,3,Credit card,Yes,0
+C1282,Male,47.0,28.0,Month-to-month,107.65,3014.2,2,Cash,Yes,0
+C1283,Male,46.0,9.0,Month-to-month,92.99,836.91,2,Cash,No,0
+C1284,Female,77.0,29.0,One year,72.42,2100.18,5,UPI,No,0
+C1285,Male,33.0,28.0,Month-to-month,31.33,877.24,0,Cash,Yes,0
+C1286,Female,59.0,24.0,Month-to-month,70.27,1686.48,2,Cash,Yes,0
+C1287,Female,78.0,19.0,Month-to-month,36.96,702.24,1,Credit card,Yes,0
+C1288,Female,18.0,17.0,Month-to-month,101.56,1726.52,0,UPI,No,0
+C1289,Female,66.0,12.0,Month-to-month,85.23,1022.76,0,Cash,No,0
+C1290,Male,48.0,57.0,Month-to-month,67.39,3841.23,4,UPI,Yes,0
+C1291,Male,77.0,23.0,Month-to-month,18.0,414.0,3,Bank transfer,Yes,0
+C1292,Female,53.0,23.0,Two year,40.41,929.43,1,Cash,No,0
+C1293,Female,69.0,14.0,Month-to-month,82.19,1150.66,6,Cash,Yes,0
+C1294,Male,28.0,54.0,Two year,95.32,5147.28,2,UPI,No,0
+C1295,Female,26.0,18.0,Two year,92.73,1669.14,2,UPI,No,0
+C1296,Female,75.0,30.0,Two year,25.2,756.0,1,Credit card,No,0
+C1297,Female,50.0,34.0,Two year,72.54,2466.36,0,UPI,No,0
+C1298,Male,52.0,28.0,One year,90.39,2530.92,0,UPI,No,0
+C1299,Male,28.0,9.0,One year,23.54,211.86,2,UPI,No,0
+C1300,Male,32.0,38.0,One year,64.8,2462.4,1,UPI,Yes,0
+C1301,Male,68.0,18.0,Month-to-month,71.85,1293.3,0,Cash,Yes,0
+C1302,Male,36.0,41.0,Month-to-month,57.48,2356.68,3,Cash,Yes,0
+C1303,Male,54.0,25.0,Month-to-month,18.7,467.5,1,Bank transfer,No,0
+C1304,Male,37.0,35.0,Two year,56.86,1990.1,2,Credit card,No,0
+C1305,Male,34.0,52.0,Month-to-month,56.82,2954.64,5,UPI,Yes,0
+C1306,Male,28.0,38.0,Month-to-month,61.3,2329.4,0,Bank transfer,Yes,0
+C1307,Male,75.0,36.0,One year,50.91,1832.76,0,Credit card,No,0
+C1308,Male,76.0,39.0,Month-to-month,53.92,2102.88,0,UPI,No,0
+C1309,Female,25.0,15.0,Month-to-month,64.01,1480.5900000000001,3,Bank transfer,No,0
+C1310,Female,39.0,42.0,Month-to-month,76.06,3194.52,1,Cash,No,0
+C1311,Female,52.0,22.0,Month-to-month,57.39,1262.58,1,Cash,No,0
+C1312,Female,41.0,22.0,Month-to-month,54.76,1204.72,1,UPI,Yes,0
+C1313,Male,62.0,27.0,Month-to-month,67.31,1817.37,3,UPI,No,0
+C1314,Female,34.0,21.0,Month-to-month,18.0,378.0,1,UPI,No,0
+C1315,Male,21.0,13.0,Month-to-month,76.93,1000.09,1,Bank transfer,Yes,0
+C1316,Female,38.0,26.0,Month-to-month,64.99,1689.74,3,UPI,No,0
+C1317,Male,55.0,22.0,Month-to-month,65.99,1451.78,1,UPI,Yes,0
+C1318,Male,29.0,22.0,Month-to-month,89.02,1958.44,1,Credit card,No,0
+C1319,Female,68.0,25.0,Two year,18.0,450.0,2,UPI,No,0
+C1320,Male,18.0,4.0,Two year,18.0,72.0,4,Credit card,No,0
+C1321,Female,22.0,22.0,Month-to-month,71.85,1580.7,0,Bank transfer,No,0
+C1322,Female,49.0,56.0,Month-to-month,64.82,3629.92,4,Cash,Yes,0
+C1323,Male,49.0,53.0,Month-to-month,69.25,3670.25,3,Cash,No,0
+C1324,Male,36.0,27.0,Two year,53.45,1443.15,0,UPI,No,0
+C1325,Female,34.0,26.0,One year,81.61,2121.86,1,Cash,No,0
+C1326,Female,22.0,3.0,Two year,88.32,264.96,2,Cash,No,0
+C1327,Female,46.0,18.0,Month-to-month,77.1,1387.8,0,UPI,Yes,0
+C1328,Female,41.0,39.0,One year,58.48,2280.72,1,Cash,No,0
+C1329,Female,25.0,20.0,Month-to-month,60.760000000000005,360.0,2,UPI,No,0
+C1330,Female,42.0,47.0,One year,84.23,3958.81,3,Cash,No,0
+C1331,Female,76.0,45.0,Month-to-month,95.54,4299.3,6,UPI,Yes,0
+C1332,Male,34.0,18.0,One year,81.11,1459.98,2,UPI,No,0
+C1333,Female,73.0,28.0,Two year,43.01,1204.28,1,Credit card,No,0
+C1334,Male,34.0,58.0,Month-to-month,81.84,4746.72,1,Cash,No,0
+C1335,Male,29.0,9.0,One year,86.51,778.59,1,UPI,No,0
+C1336,Female,46.0,26.0,Month-to-month,103.97,2183.37,2,Cash,No,0
+C1337,Male,38.0,8.0,One year,43.1,344.8,2,Credit card,Yes,0
+C1338,Female,25.0,14.0,Month-to-month,59.34,830.76,3,Bank transfer,Yes,0
+C1339,Female,54.0,68.0,Two year,83.68,5690.24,3,UPI,No,0
+C1340,Male,38.0,21.0,Month-to-month,66.44,1395.24,2,UPI,No,0
+C1341,Male,62.0,6.0,Month-to-month,37.07,222.42,2,Credit card,No,0
+C1342,Female,48.0,13.0,Two year,75.37,979.81,0,Credit card,No,0
+C1343,Female,45.0,8.0,One year,79.47,635.76,0,UPI,No,0
+C1344,Female,47.0,29.0,One year,67.2,1948.8,1,UPI,No,0
+C1345,Male,27.0,34.0,One year,70.49,2396.66,4,Cash,No,0
+C1346,Female,62.0,43.0,Two year,58.53,2516.79,0,UPI,No,0
+C1347,Male,24.0,38.0,Month-to-month,101.96,3874.48,1,Credit card,Yes,0
+C1348,Male,62.0,9.0,One year,42.48,382.32,0,UPI,No,0
+C1349,Male,79.0,33.0,Month-to-month,60.760000000000005,1660.56,1,Bank transfer,No,0
+C1350,Male,65.0,24.0,One year,60.760000000000005,1566.48,60,UPI,No,1
+C1351,Female,46.0,46.0,Month-to-month,60.760000000000005,4000.62,3,UPI,No,0
+C1352,Female,37.0,40.0,One year,27.57,1102.8,2,UPI,No,0
+C1353,Male,72.0,72.0,One year,32.24,2321.28,1,Bank transfer,No,0
+C1354,Female,33.0,14.0,Month-to-month,18.0,252.0,3,Credit card,Yes,0
+C1355,Male,47.0,12.0,Month-to-month,65.82,789.84,3,Credit card,Yes,0
+C1356,Female,65.0,19.0,One year,37.04,703.76,0,Cash,No,0
+C1357,Male,75.0,25.0,One year,55.39,1384.75,4,UPI,Yes,0
+C1358,Male,75.0,17.0,Month-to-month,81.53,1386.01,1,UPI,Yes,0
+C1359,Female,23.0,14.0,One year,48.96,685.44,0,Bank transfer,No,0
+C1360,Female,73.0,31.0,Two year,70.78,2194.18,0,Credit card,No,0
+C1361,Female,25.0,19.0,Month-to-month,57.52,1092.88,2,Bank transfer,Yes,0
+C1362,Female,54.0,16.0,Month-to-month,81.8,1308.8,3,UPI,Yes,0
+C1363,Male,75.0,9.0,Month-to-month,76.88,691.92,1,Credit card,No,0
+C1364,Male,58.0,4.0,One year,47.7,190.8,2,UPI,No,0
+C1365,Female,46.0,54.0,Month-to-month,60.78,3282.12,3,UPI,Yes,0
+C1366,Female,39.0,53.0,One year,91.09,4827.77,2,Credit card,No,0
+C1367,Male,37.0,41.0,One year,74.83,3068.03,2,Bank transfer,Yes,0
+C1368,Male,38.0,36.0,Month-to-month,30.08,1082.88,1,Bank transfer,No,0
+C1369,Female,40.0,18.0,Two year,81.39,1465.02,3,UPI,Yes,0
+C1370,Male,60.0,37.0,One year,37.88,1401.56,3,Cash,No,0
+C1371,Male,46.0,12.0,Month-to-month,100.31,1203.72,4,Bank transfer,Yes,0
+C1372,Female,63.0,28.0,Month-to-month,90.6,2536.8,1,Cash,No,0
+C1373,Male,43.0,15.0,Month-to-month,72.25,1083.75,1,Credit card,Yes,0
+C1374,Male,37.0,37.0,Month-to-month,68.93,2550.41,2,Cash,No,0
+C1375,Female,29.0,60.0,Month-to-month,59.77,3586.2,0,UPI,No,0
+C1376,Male,52.0,13.0,Two year,81.96,1065.48,2,Bank transfer,No,0
+C1377,Female,73.0,18.0,Month-to-month,55.73,1003.14,6,Cash,Yes,0
+C1378,Female,46.0,27.0,Month-to-month,70.89,1914.03,1,UPI,Yes,0
+C1379,Male,33.0,6.0,One year,86.8,520.8,1,UPI,No,0
+C1380,Female,47.0,8.0,One year,50.95,407.6,1,Credit card,No,0
+C1381,Female,61.0,59.0,Two year,49.6,2926.4,1,Bank transfer,No,0
+C1382,Male,55.0,31.0,One year,35.14,1089.34,2,Cash,No,0
+C1383,Female,22.0,17.0,Month-to-month,38.39,652.63,4,UPI,No,0
+C1384,Male,54.0,26.0,Month-to-month,19.29,501.54,1,Credit card,No,0
+C1385,Male,20.0,19.0,Two year,83.25,1581.75,0,UPI,No,0
+C1386,Female,25.0,28.0,One year,110.22,3086.16,6,UPI,No,0
+C1387,Female,58.0,20.0,Two year,100.63,2012.6,0,Cash,No,0
+C1388,Female,24.0,24.0,Month-to-month,24.35,584.4,2,Credit card,No,0
+C1389,Female,39.0,39.0,Two year,83.12,3241.68,0,UPI,No,0
+C1390,Female,54.0,37.0,One year,100.55,3720.35,2,Bank transfer,No,0
+C1391,Male,58.0,58.0,Month-to-month,53.58,3107.64,0,Credit card,No,0
+C1392,Male,45.0,33.0,One year,67.54,2228.82,2,Cash,No,0
+C1393,Female,46.0,27.0,One year,18.0,486.0,4,Cash,Yes,0
+C1394,Female,67.0,62.0,Month-to-month,71.67,4443.54,1,UPI,No,0
+C1395,Male,76.0,23.0,Month-to-month,38.41,883.43,0,Bank transfer,No,0
+C1396,Male,73.0,4.0,Two year,69.99,279.96,4,Cash,No,0
+C1397,Female,64.0,41.0,Month-to-month,25.97,1064.77,3,Bank transfer,No,0
+C1398,Male,42.0,30.0,Month-to-month,78.57,2357.1,3,Credit card,Yes,0
+C1399,Male,72.0,26.0,Month-to-month,90.61,2355.86,1,Credit card,Yes,0
+C1400,Female,48.0,42.0,Month-to-month,45.42,1907.64,3,UPI,Yes,0
+C1401,Female,26.0,20.0,Two year,36.58,731.6,2,Credit card,No,0
+C1402,Female,70.0,4.0,One year,18.0,72.0,5,UPI,Yes,0
+C1403,Female,37.0,42.0,Month-to-month,58.34,2450.28,5,Bank transfer,No,0
+C1404,Female,76.0,17.0,Two year,50.46,857.82,1,Bank transfer,No,0
+C1405,Female,40.0,13.0,Month-to-month,26.22,340.86,1,Credit card,No,0
+C1406,Female,71.0,5.0,Month-to-month,76.33,381.65,2,Credit card,Yes,0
+C1407,Female,51.0,40.0,Two year,53.75,2150.0,5,Credit card,No,0
+C1408,Male,46.0,3.0,Month-to-month,38.11,114.33,1,UPI,Yes,0
+C1409,Female,36.0,52.0,Two year,51.14,2659.28,3,Cash,No,0
+C1410,Female,69.0,21.0,One year,91.78,1927.38,4,UPI,Yes,0
+C1411,Male,21.0,42.0,One year,80.07,3362.94,5,UPI,Yes,0
+C1412,Male,47.0,26.0,Month-to-month,61.75,2037.75,4,Bank transfer,Yes,0
+C1413,Male,40.0,69.0,Two year,80.48,5553.12,2,Credit card,No,0
+C1414,Male,51.0,33.0,Month-to-month,35.98,1187.34,0,Credit card,Yes,0
+C1415,Male,33.0,51.0,Month-to-month,65.81,3356.31,1,Credit card,No,0
+C1416,Female,59.0,18.0,Month-to-month,68.68,1236.24,1,Bank transfer,No,0
+C1417,Male,41.0,8.0,Month-to-month,53.25,426.0,0,UPI,No,0
+C1418,Male,46.0,45.0,Month-to-month,75.89,3415.05,1,Bank transfer,Yes,0
+C1419,Male,30.0,8.0,Two year,45.49,363.92,2,Bank transfer,Yes,0
+C1420,Male,61.0,40.0,One year,77.75,3110.0,1,UPI,No,0
+C1421,Female,34.0,12.0,Month-to-month,78.8,945.6,3,Cash,Yes,0
+C1422,Male,37.0,31.0,Month-to-month,18.0,558.0,1,Cash,No,0
+C1423,Female,56.0,70.0,Month-to-month,94.76,6633.2,3,Credit card,Yes,0
+C1424,Male,38.0,38.0,One year,18.0,684.0,60,Cash,No,1
+C1425,Male,42.0,23.0,Two year,49.6,1140.8,2,Credit card,Yes,0
+C1426,Female,33.0,34.0,Month-to-month,90.63,3081.42,4,Credit card,Yes,0
+C1427,Male,39.0,18.0,Two year,57.07,1027.26,3,Bank transfer,Yes,0
+C1428,Female,60.0,72.0,Month-to-month,28.35,1480.5900000000001,3,Credit card,No,0
+C1429,Female,51.0,16.0,Two year,37.66,602.56,1,UPI,Yes,0
+C1430,Female,79.0,24.0,Two year,90.67,2176.08,2,Credit card,No,0
+C1431,Female,65.0,36.0,One year,18.0,1480.5900000000001,2,UPI,No,0
+C1432,Male,19.0,32.0,One year,93.22,2983.04,1,Cash,No,0
+C1433,Male,41.0,35.0,Two year,63.62,2226.7,5,UPI,Yes,0
+C1434,Male,35.0,19.0,Month-to-month,35.19,668.61,3,UPI,Yes,0
+C1435,Male,54.0,22.0,Month-to-month,50.42,1109.24,3,Bank transfer,Yes,0
+C1436,Female,34.0,44.0,Month-to-month,39.57,1741.08,0,UPI,Yes,0
+C1437,Male,77.0,43.0,Month-to-month,86.66,3726.38,5,UPI,No,0
+C1438,Female,36.0,33.0,One year,83.31,2749.23,0,UPI,No,0
+C1439,Male,50.0,54.0,One year,22.02,1189.08,1,Cash,No,0
+C1440,Male,25.0,45.0,Two year,54.91,2470.95,1,UPI,No,0
+C1441,Female,74.0,42.0,Month-to-month,60.760000000000005,1823.64,1,Credit card,Yes,0
+C1442,Male,74.0,26.0,One year,97.34,778.72,1,Cash,No,0
+C1443,Male,67.0,33.0,Month-to-month,31.25,1031.25,2,Cash,Yes,0
+C1444,Female,39.0,29.0,Month-to-month,105.11,3048.19,4,UPI,No,0
+C1445,Female,21.0,58.0,One year,64.17,3721.86,3,Bank transfer,No,0
+C1446,Female,62.0,1.0,Two year,35.95,35.95,4,Cash,Yes,0
+C1447,Female,44.0,24.0,One year,48.07,1153.68,2,Bank transfer,Yes,0
+C1448,Female,79.0,28.0,Month-to-month,44.96,1258.88,0,UPI,Yes,0
+C1449,Female,61.0,12.0,One year,33.13,397.56,4,Cash,No,0
+C1450,Female,51.0,14.0,Month-to-month,67.37,943.18,3,Cash,Yes,0
+C1451,Male,79.0,58.0,Two year,34.3,1989.4,1,Bank transfer,No,0
+C1452,Female,46.0,34.0,One year,18.0,612.0,2,Credit card,No,0
+C1453,Male,46.0,70.0,Month-to-month,55.51,3885.7,2,UPI,No,0
+C1454,Male,19.0,23.0,Month-to-month,19.93,458.39,2,Bank transfer,Yes,0
+C1455,Male,23.0,9.0,Month-to-month,46.2,415.8,1,UPI,Yes,0
+C1456,Female,45.0,21.0,Two year,42.27,887.67,1,Bank transfer,No,0
+C1457,Male,52.0,19.0,Month-to-month,43.22,821.18,0,Bank transfer,Yes,0
+C1458,Female,19.0,39.0,One year,115.02,4485.78,1,Credit card,No,0
+C1459,Male,25.0,38.0,One year,66.41,2523.58,1,Bank transfer,Yes,0
+C1460,Female,61.0,35.0,One year,71.13,2489.55,3,Bank transfer,Yes,0
+C1461,Female,64.0,72.0,Month-to-month,20.59,1482.48,1,Credit card,No,0
+C1462,Female,19.0,53.0,Two year,48.65,2578.45,1,Bank transfer,No,0
+C1463,Male,49.0,15.0,Month-to-month,70.38,1055.7,2,Bank transfer,Yes,0
+C1464,Female,23.0,46.0,One year,39.39,1811.94,2,Credit card,No,0
+C1465,Male,46.0,27.0,One year,87.7,1480.5900000000001,3,Bank transfer,No,0
+C1466,Female,69.0,23.0,One year,34.93,803.39,1,UPI,No,0
+C1467,Male,71.0,56.0,Two year,57.84,3239.04,1,UPI,Yes,0
+C1468,Female,55.0,14.0,Month-to-month,50.35,704.9,2,Bank transfer,Yes,0
+C1469,Female,56.0,44.0,Month-to-month,69.11,3040.84,0,Credit card,No,0
+C1470,Female,46.0,40.0,Month-to-month,48.99,1959.6,3,Credit card,No,0
+C1471,Female,55.0,14.0,Month-to-month,58.23,815.22,0,UPI,Yes,0
+C1472,Male,45.0,7.0,Month-to-month,59.1,413.7,1,Cash,No,0
+C1473,Female,64.0,25.0,Month-to-month,46.64,1166.0,3,Credit card,No,0
+C1474,Male,54.0,1.0,Month-to-month,77.13,77.13,0,Cash,Yes,0
+C1475,Female,70.0,49.0,Month-to-month,70.96,3477.04,0,Credit card,No,0
+C1476,Male,50.0,32.0,Month-to-month,62.78,2008.96,2,UPI,No,0
+C1477,Female,46.0,57.0,One year,54.24,3091.68,2,UPI,No,0
+C1478,Female,20.0,31.0,One year,84.91,2632.21,1,UPI,No,0
+C1479,Female,20.0,59.0,Month-to-month,59.1,3486.9,6,Credit card,No,0
+C1480,Female,24.0,18.0,Month-to-month,57.33,1031.94,6,Cash,No,0
+C1481,Male,52.0,35.0,Month-to-month,67.62,2366.7,4,UPI,No,0
+C1482,Female,61.0,20.0,One year,107.41,2148.2,3,Cash,No,0
+C1483,Female,31.0,24.0,Month-to-month,31.49,1480.5900000000001,4,Bank transfer,Yes,0
+C1484,Female,27.0,28.0,Month-to-month,84.25,2359.0,4,Bank transfer,No,0
+C1485,Female,71.0,32.0,Month-to-month,18.0,576.0,1,UPI,No,0
+C1486,Female,64.0,16.0,Month-to-month,60.760000000000005,1126.88,2,Bank transfer,Yes,0
+C1487,Male,58.0,34.0,Month-to-month,104.38,3548.92,3,Cash,Yes,0
+C1488,Female,48.0,27.0,One year,77.22,2084.94,1,Cash,No,0
+C1489,Female,44.0,10.0,One year,60.760000000000005,692.7,3,Cash,No,0
+C1490,Female,19.0,6.0,Month-to-month,50.99,305.94,1,UPI,No,0
+C1491,Male,46.0,49.0,One year,65.78,3223.22,2,Bank transfer,No,0
+C1492,Female,73.0,24.0,One year,58.7,1408.8,2,UPI,Yes,0
+C1493,Female,39.0,9.0,Month-to-month,45.35,408.15,1,Cash,Yes,0
+C1494,Male,61.0,65.0,Month-to-month,57.75,3753.75,3,Cash,No,0
+C1495,Male,61.0,36.0,Month-to-month,69.96,2518.56,6,Cash,Yes,0
+C1496,Male,37.0,32.0,Month-to-month,45.82,1466.24,1,Credit card,No,0
+C1497,Female,30.0,15.0,One year,44.84,672.6,2,UPI,Yes,0
+C1498,Male,60.0,9.0,Month-to-month,30.99,278.91,3,Bank transfer,No,0
+C1499,Female,23.0,29.0,Month-to-month,74.77,2168.33,2,Bank transfer,Yes,0

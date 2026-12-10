@@ -1,0 +1,21 @@
+step,column,issue,action,rows_affected
+standardise,gender,placeholder/blank text,converted to NaN,15
+standardise,age,placeholder/blank text,converted to NaN,25
+standardise,monthly_charges,placeholder/blank text,converted to NaN,20
+standardise,total_charges,placeholder/blank text,converted to NaN,10
+standardise,payment_method,placeholder/blank text,converted to NaN,12
+type,total_charges,currency/percent symbols in numbers,"stripped symbols, cast to numeric",40
+standardise,churn,inconsistent labels (Y/N/yes/no...),mapped to Yes/No,30
+standardise,gender,inconsistent casing/spacing,mapped to most common spelling,28
+standardise,contract,inconsistent casing/spacing,mapped to most common spelling,21
+duplicates,all,exact duplicate rows,kept first occurrence,12
+validity,age,negative values (invalid),set to NaN then imputed,1
+validity,tenure_months,negative values (invalid),set to NaN then imputed,4
+validity,age,outside plausible range 0-100,set to NaN then imputed,2
+outliers,support_calls,extreme values (3x IQR),"kept, flagged in *_outlier_flag column",5
+missing,gender,missing categorical,imputed with mode (Female),15
+missing,age,missing numeric,imputed with median (46.00),28
+missing,tenure_months,missing numeric,imputed with median (26.00),4
+missing,monthly_charges,missing numeric,imputed with median (60.76),20
+missing,total_charges,missing numeric,imputed with median (1480.59),10
+missing,payment_method,missing categorical,imputed with mode (UPI),12
